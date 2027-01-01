@@ -18,7 +18,7 @@ CREATE TABLE GeoIPCache (
 ) ENGINE=Memory;
 
 -- Create a table for storing product descriptions for different countries (Columns: ID, CountryID, ProductID, Description )
-CREATE TABLE ProductDescriptions (
+CREATE TABLE ProductDescription (
     ID INT AUTO_INCREMENT,
     CountryID INT,
     ProductID INT,
